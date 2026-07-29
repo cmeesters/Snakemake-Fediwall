@@ -1,13 +1,33 @@
 {
-  "title": "Snakemake Fediwall",
-  "search": "#Snakemake #SnakemakeWorkflow #SnakemakePipeline",
-  "instances": [
-    "fediscience.org",
-    "mstdn.science",
-    "scicomm.xyz",
-    "genomic.social"
-  ],
-  "theme": "dark",
-  "columns": 4,
-  "layout": "columns"
+    "servers": [
+	    "mastodon.social",
+	    "fediscience.org",
+	    "mstdn.science",
+	    "scicomm.xyz",
+	    "genomic.social",
+	    "fosstodon.org"
+    ],
+    "tags": ["Snakemake", "SnakemakeWorkflow", "SnakemakePipeline"],
+    "accounts": [],
+
+    "loadPublic": false,
+    "loadFederated": false,
+    "loadTrends": false,
+
+    "languages": [],
+    "badWords": [],
+    "hideSensitive": true,
+    "hideBots": true,
+    "hideReplies": true,
+    "hideBoosts": false,
+
+    "limit": 20,
+    "interval": 10,
+
+    "title": "Snakemake Fediwall",
+    "theme": "auto",
+    "showInfobar": true,
+    "showText": true,
+    "showMedia": true,
+    "playVideos": true
 }

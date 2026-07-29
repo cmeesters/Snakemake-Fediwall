@@ -1,0 +1,13 @@
+{
+  "title": "Snakemake Fediwall",
+  "search": "#Snakemake #SnakemakeWorkflow #SnakemakePipeline",
+  "instances": [
+    "fediscience.org",
+    "mstdn.science",
+    "scicomm.xyz",
+    "genomic.social"
+  ],
+  "theme": "dark",
+  "columns": 4,
+  "layout": "columns"
+}
